@@ -1,0 +1,95 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, sans-serif;
+    background:linear-gradient(180deg,#9c009c,#6a007a);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+}
+
+/* CONTENEDOR CENTRAL */
+.contenedor{
+    width:420px;
+    text-align:center;
+    color:white;
+}
+
+/* BLOQUE SUPERIOR */
+.bloque-superior{
+    width:100%;
+}
+
+/* VERDE */
+.verde{
+    background:#4CAF60;
+    padding:25px;
+    font-size:40px;
+}
+
+/* JUGADORES */
+.jugadores{
+    display:flex;
+    justify-content:space-around;
+    background:#d9d9d9;
+    padding:25px 0;
+    color:black;
+}
+
+.circulo{
+    width:90px;
+    height:90px;
+    background:black;
+    border-radius:50%;
+    margin:0 auto 10px;
+}
+
+/* ROJO */
+.rojo{
+    background:#ff1a1a;
+    padding:30px;
+    font-size:60px;
+}
+
+/* ZONA NEGRA DETRÁS */
+.zona-negra{
+    background:black;
+    padding:40px 0;
+}
+
+/* TEXTO */
+.campeon{
+    margin-bottom:30px;
+    font-size:22px;
+}
+
+/* FONDO NEGRO DETRÁS DE LA TARJETA */
+.fondo-negro{
+    background:black;
+    padding:60px 0;
+}
+
+/* TARJETA GRIS */
+.tarjeta{
+    width:300px;
+    height:180px;
+    background:#cfcfcf;
+    margin:0 auto;
+    border-radius:35px;
+}
+
+/* MENU */
+.menu{
+    width:100%;
+    background:#4CAF60;
+    display:flex;
+    justify-content:space-around;
+    padding:20px 0;
+    font-weight:bold;
+    margin-top:60px;
+}
